@@ -121,3 +121,22 @@ Socket.IO enables real-time equipment updates. When equipment information is add
 ## Project
 
 EyeROV Equipment Tracker – Full Stack Development Take-Home Assignment
+## Screenshots
+
+### Login Page
+![Login Page](screenshots/LOGIN.png)
+
+### Equipment Dashboard
+![Dashboard](screenshots/DASHBOARD.png)
+
+### Add Equipment
+![Add Equipment](screenshots/ADD-EQUIPMENT.png)
+
+### Save Equipment
+![Save Equipment](screenshots/SAVE-EQUIOMENT.png)
+
+### Update Equipment
+![Update Equipment](screenshots/update%20live.png)
+
+### Delete Equipment
+![Delete Equipment](screenshots/DELETE.png)
