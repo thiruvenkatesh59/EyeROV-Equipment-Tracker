@@ -140,3 +140,6 @@ EyeROV Equipment Tracker – Full Stack Development Take-Home Assignment
 
 ### Delete Equipment
 ![Delete Equipment](screenshots/DELETE.png)
+## Demo Video
+
+[Watch Equipment Tracker Demo](https://drive.google.com/file/d/1seiGM97alTtY2kivl7IJqxFLOaNETr5x/view?usp=drive_link)
