@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EyeROV - Equipment Dashboard</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2>EyeROV</h2>
+        <p>Equipment Tracker</p>
+
+        <nav>
+            <a href="#" class="active">Dashboard</a>
+            <a href="#" id="equipmentLink">Equipment</a>
+        </nav>
+
+        <button id="logoutButton">Logout</button>
+    </div>
+
+    <!-- Main Dashboard -->
+    <main class="main-content">
+
+        <header>
+            <div>
+                <h1>Equipment Dashboard</h1>
+                <p>Manage and monitor your equipment</p>
+            </div>
+
+            <div class="user-info">
+                Welcome, <span id="username">Admin</span>
+            </div>
+        </header>
+
+        <!-- Statistics -->
+        <section class="stats-container">
+
+            <div class="stat-card">
+                <h3>Total Equipment</h3>
+                <p id="totalCount">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Available</h3>
+                <p id="availableCount">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>In Use</h3>
+                <p id="inUseCount">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Maintenance</h3>
+                <p id="maintenanceCount">0</p>
+            </div>
+
+        </section>
+
+        <!-- Equipment List -->
+        <section class="equipment-section">
+
+            <div class="section-header">
+                <h2>Equipment List</h2>
+
+                <button id="addEquipmentButton">
+                    + Add Equipment
+                </button>
+            </div>
+
+            <div class="table-container">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Type</th>
+                            <th>Status</th>
+                            <th>Created Date</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="equipmentTableBody">
+                        <tr>
+                            <td colspan="6">Loading equipment...</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Add Equipment Modal -->
+    <div id="equipmentModal" class="modal">
+
+        <div class="modal-content">
+
+            <h2>Add New Equipment</h2>
+
+            <form id="equipmentForm">
+
+                <label for="equipmentName">Equipment Name</label>
+                <input
+                    type="text"
+                    id="equipmentName"
+                    placeholder="Enter equipment name"
+                    required
+                >
+
+                <label for="equipmentType">Equipment Type</label>
+                <input
+                    type="text"
+                    id="equipmentType"
+                    placeholder="Enter equipment type"
+                    required
+                >
+
+                <label for="equipmentStatus">Equipment Status</label>
+
+                <select id="equipmentStatus" required>
+                    <option value="Available">Available</option>
+                    <option value="In Use">In Use</option>
+                    <option value="Maintenance">Maintenance</option>
+                </select>
+
+                <div class="modal-buttons">
+
+                    <button type="submit">
+                        Save Equipment
+                    </button>
+
+                    <button type="button" id="closeModalButton">
+                        Cancel
+                    </button>
+
+                </div>
+
+                <p id="formMessage"></p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <!-- Socket.IO Client -->
+    <script src="/socket.io/socket.io.js"></script>
+
+    <!-- Dashboard JavaScript -->
+    <script src="js/equipment.js"></script>
+
+    <!-- Real-Time Updates -->
+    <script src="js/socket.js"></script>
+
+</body>
+</html>
